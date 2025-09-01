@@ -1,0 +1,3 @@
+[submodule "secure-web-app-aws"]
+	path = secure-web-app-aws
+	url = https://github.com/arthur3434/secure-web-app-aws.git
